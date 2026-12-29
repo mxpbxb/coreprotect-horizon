@@ -20,6 +20,10 @@ Server-side only: players don't need it installed.
 
 The log is kept in the world's folder at `coreprotect/log.txt`, so world backups carry it.
 
+With Alice Dolls, a player wearing Satori can crouch and punch a block to be told everything logged
+there, newest first and 10 at a time. Punching it again goes on to older changes. The log has no time limit: it goes back
+to the day this mod was added, unless `/co purge` was used.
+
 ## Commands
 
 All commands need permission level 2 (operators). `/co`, `/core` and `/coreprotect` are the same.
